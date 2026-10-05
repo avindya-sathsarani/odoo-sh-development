@@ -12,6 +12,7 @@ A simple module created to test the Odoo.sh development and deployment workflow.
     "license": "LGPL-3",
     "depends": ["base"],
     "data": [
+        "security/ir.model.access.csv",
         "views/demo_views.xml",
     ],
     "installable": True,
