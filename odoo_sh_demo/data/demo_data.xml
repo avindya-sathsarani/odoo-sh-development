@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="demo_record_1" model="odoo.sh.demo">
+        <field name="name">Development Test</field>
+        <field name="description">Sample record created for the Odoo.sh development workflow.</field>
+        <field name="active">True</field>
+    </record>
+
+    <record id="demo_record_2" model="odoo.sh.demo">
+        <field name="name">GitHub Integration Test</field>
+        <field name="description">Testing GitHub to Odoo.sh automated deployment.</field>
+        <field name="active">True</field>
+    </record>
+
+    <record id="demo_record_3" model="odoo.sh.demo">
+        <field name="name">Branch Deployment Test</field>
+        <field name="description">Testing data deployment through a separate development branch.</field>
+        <field name="active">True</field>
+    </record>
+
+</odoo>

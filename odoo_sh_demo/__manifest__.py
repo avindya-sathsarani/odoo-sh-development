@@ -14,6 +14,7 @@ A simple module created to test the Odoo.sh development and deployment workflow.
     "data": [
         "security/ir.access.csv",
         "views/demo_views.xml",
+         "data/demo_data.xml",
     ],
     "installable": True,
     "application": True,
